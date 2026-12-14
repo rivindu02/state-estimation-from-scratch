@@ -1,0 +1,240 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 40
+      Color: 225; 225; 225
+      Alpha: 0.6
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Landmarks
+      Enabled: true
+      Topic:
+        Depth: 5
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /landmarks
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Info
+      Enabled: true
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /info
+    - Class: rviz_default_plugins/PoseArray
+      Name: PF particles
+      Enabled: true
+      Shape: Arrow (Flat)
+      Arrow Length: 0.3
+      Alpha: 0.5
+      Color: 0; 184; 148
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /pf/particles
+    - Class: rviz_default_plugins/Path
+      Name: truth path
+      Enabled: true
+      Color: 25; 25; 25
+      Alpha: 0.35
+      Line Style: Billboards
+      Line Width: 0.16
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /truth/path
+    - Class: rviz_default_plugins/Path
+      Name: ekf path
+      Enabled: true
+      Color: 37; 125; 224
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 0.05
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /ekf/path
+    - Class: rviz_default_plugins/Path
+      Name: ukf path
+      Enabled: true
+      Color: 236; 70; 71
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 0.05
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /ukf/path
+    - Class: rviz_default_plugins/Path
+      Name: mhekf path
+      Enabled: true
+      Color: 242; 166; 0
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 0.05
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /mhekf/path
+    - Class: rviz_default_plugins/Path
+      Name: pf path
+      Enabled: true
+      Color: 0; 184; 148
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 0.05
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /pf/path
+    - Class: rviz_default_plugins/Pose
+      Name: truth pose
+      Enabled: true
+      Color: 25; 25; 25
+      Shape: Arrow
+      Shaft Length: 0.8
+      Shaft Radius: 0.08
+      Head Length: 0.4
+      Head Radius: 0.2
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /truth/pose
+    - Class: rviz_default_plugins/PoseWithCovariance
+      Name: ekf pose
+      Enabled: true
+      Color: 37; 125; 224
+      Shape: Arrow
+      Shaft Length: 0.8
+      Shaft Radius: 0.06
+      Head Length: 0.4
+      Head Radius: 0.18
+      Covariance:
+        Value: true
+        Position:
+          Value: true
+          Color: 37; 125; 224
+          Alpha: 0.3
+          Scale: 2.45
+        Orientation:
+          Value: false
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /ekf/pose
+    - Class: rviz_default_plugins/PoseWithCovariance
+      Name: ukf pose
+      Enabled: true
+      Color: 236; 70; 71
+      Shape: Arrow
+      Shaft Length: 0.8
+      Shaft Radius: 0.06
+      Head Length: 0.4
+      Head Radius: 0.18
+      Covariance:
+        Value: true
+        Position:
+          Value: true
+          Color: 236; 70; 71
+          Alpha: 0.3
+          Scale: 2.45
+        Orientation:
+          Value: false
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /ukf/pose
+    - Class: rviz_default_plugins/PoseWithCovariance
+      Name: mhekf pose
+      Enabled: true
+      Color: 242; 166; 0
+      Shape: Arrow
+      Shaft Length: 0.8
+      Shaft Radius: 0.06
+      Head Length: 0.4
+      Head Radius: 0.18
+      Covariance:
+        Value: true
+        Position:
+          Value: true
+          Color: 242; 166; 0
+          Alpha: 0.3
+          Scale: 2.45
+        Orientation:
+          Value: false
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /mhekf/pose
+    - Class: rviz_default_plugins/PoseWithCovariance
+      Name: pf pose
+      Enabled: true
+      Color: 0; 184; 148
+      Shape: Arrow
+      Shaft Length: 0.8
+      Shaft Radius: 0.06
+      Head Length: 0.4
+      Head Radius: 0.18
+      Covariance:
+        Value: true
+        Position:
+          Value: true
+          Color: 0; 184; 148
+          Alpha: 0.3
+          Scale: 2.45
+        Orientation:
+          Value: false
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /pf/pose
+  Enabled: true
+  Global Options:
+    Background Color: 255; 255; 255
+    Fixed Frame: map
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Current View
+      Scale: 28
+      Angle: 0
+      X: 0
+      Y: 0
+Window Geometry:
+  Width: 1280
+  Height: 900
